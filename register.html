@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+    <section class="head">
+        <div class="content">
+          <form action="https://formspree.io/f/xoeayepq" method="post">
+                <h2>Sign up</h2>
+
+            <div class="item">
+                <input type="text" id="text" placeholder="Username"
+                 name="username" required>
+            </div>
+
+            <div class="item">
+                <input type="password" id="password" placeholder="Password"
+                name="password" maxlength="15" required>
+            </div>
+
+            <div class="item">
+                <input type="email" id="email" placeholder="E-mail"
+                 name="email" required>
+            </div>
+
+            <div class="item">
+                <input type="text" name="address" id="address" 
+                required placeholder="Address">                 
+            </div>
+
+            <div class="item">
+                <input type="number" id="number" placeholder="Phone number"
+                 name="phone_number" required maxlength="11">
+            </div>
+
+            <div class="Age">
+                <input type="number" id="number" placeholder="Age"
+                 name="age" required maxlength="99" minlength="10">
+            </div>
+
+            <div class="item2">
+                
+                <textarea name="message" id="text" placeholder="message"></textarea>
+            </div>
+
+            <div>
+                <label for="gender"><h3>Gender</h3></label>
+            </div>
+            
+            <div>
+                <label for="gender">Male</label>
+                <input type="radio" id="gender"  name="gender"  value="male">
+            </div>
+
+            <div>
+                <label for="gender">Female</label>
+                <input type="radio" id="gender"  name="gender" value="female" >
+            </div>
+            <br>
+
+            <div>
+                <label for="Course"><h3>Course Applied</h3></label>
+                
+                <label for="text">Mathematics</label>
+                <input type="checkbox" id="Course" name="Mathematics"><br>
+
+                <label for="text">Science</label>
+                <input type="checkbox" id="Course" name="Science"><br>
+
+                <label for="text">Engineering</label>
+                <input type="checkbox" id="Course" name="Engineering"><br>
+
+                <label for="text">Computing</label>
+                <input type="checkbox" id="Course" name="Computing"><br>
+            </div><br>
+
+            <div>
+                <label for="state"><H3>State of Origin</H3></label>
+                <select name="state" id="state">
+                     <option value="">select state</option>
+                     <option value="Ogun">Ogun</option>
+                      <option value="Lagos">Lagos</option>
+                       <option value="Oyo">Oyo</option>
+                        <option value="Abia">Abia</option>
+                         <option value="Benin">Benin</option>
+                </select>
+            </div><br>
+
+            <div>
+                <label for="date">date of birth</label>
+                <input type="date" id="date" name="date of birth">
+            </div>
+
+
+
+
+            <div class="Log">
+                <input type="submit" value="Log in">
+            </div>
+
+            <div class="list">
+                <p>Have an account <a href="index.html">Click here</a></p>
+            </div>
+          </form>
+        </div>
+    </section>
+    
+</body>
+</html>
